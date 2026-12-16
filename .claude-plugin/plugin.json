@@ -1,0 +1,9 @@
+{
+  "name": "token-usage",
+  "version": "0.1.0",
+  "description": "Records the tokens and the estimated cost of every model request, and shows them by prompt, model, agent, tool, day and project. Opens with /tokens.",
+  "author": {
+    "name": "akagou"
+  },
+  "types": "./types/index.d.ts"
+}

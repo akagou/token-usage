@@ -1,0 +1,5 @@
+{
+  "name": "token-usage",
+  "owner": { "name": "akagou" },
+  "plugins": [{ "name": "token-usage", "source": "./" }]
+}
