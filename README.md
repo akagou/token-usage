@@ -44,3 +44,7 @@ The mod writes one line per request to `~/.claude/token-usage/<session id>.jsonl
 claude plugin validate .
 claude plugin test .
 ```
+
+## License
+
+[MIT](LICENSE)
